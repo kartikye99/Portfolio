@@ -12,8 +12,8 @@ const projects = [
       "An AI-powered web application that converts 2D room layouts into structured 3D architectural concepts, automating layout visualization and reducing manual design time. Features drag-and-drop uploads, dynamic state management, and automated AI prompt workflows.",
     tech: ["React.js", "JavaScript", "AI Integration", "Serverless Workers"],
     image: roomifyImg,
-    github: "https://github.com/kartikye99",
-    live: "#",
+    github: "https://github.com/kartikye99/roomify",
+    live: "https://roomify-ashen.vercel.app/",
     stats: "100+ layout submissions processed",
   },
   {
@@ -22,8 +22,8 @@ const projects = [
       "A scalable full-stack real-time chat platform supporting secure user authentication, instant messaging, and dynamic conversation management. Uses WebSocket-based messaging via Socket.io for low-latency communication.",
     tech: ["React", "Node.js", "Express.js", "MongoDB", "Socket.io", "JWT"],
     image: chatAppImg,
-    github: "https://github.com/kartikye99",
-    live: "#",
+    github: "https://github.com/kartikye99/Chatify---A-real-time-chat-web-app",
+    live: "https://chatify-a-real-time-chat-web-app-production.up.railway.app/",
     stats: "50+ simulated multi-user interactions",
   },
 ];

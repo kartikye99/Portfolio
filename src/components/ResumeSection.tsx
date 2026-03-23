@@ -105,7 +105,7 @@ const ResumeSection = () => {
         {/* Header */}
         <ScrollReveal>
           <div className="text-center mb-8">
-            <p className="font-display text-sm uppercase tracking-widest text-primary mb-3">// Resume</p>
+            <p className="font-display text-sm uppercase tracking-widest text-primary mb-3">Resume</p>
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4" style={{ lineHeight: 1.05 }}>
               Experience
             </h2>

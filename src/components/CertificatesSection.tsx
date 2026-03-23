@@ -134,7 +134,6 @@ const CertificatesSection = () => {
         <ScrollReveal>
           <div className="text-center mb-12">
             <p className="font-display text-sm uppercase tracking-widest text-primary mb-3">
-              // Certificates
             </p>
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4" style={{ lineHeight: 1.05 }}>
               Certifications
